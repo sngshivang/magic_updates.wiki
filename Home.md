@@ -1,6 +1,6 @@
 Welcome to the Magic Updates wiki!
 
-[Download link here!](https://github.com/sngshivang/magic_updates/raw/master/magicupdates_0_1_6.zip)
+[Download link here!](https://github.com/sngshivang/magic_updates/raw/master/magicupdates_0_1_7.zip)
 
 Application Quick summary of what this application does:- Magic Updates fetches link for latest cumulative updates for your Windows 10 operating system. All updates are downloaded from Microsoft's update catalog and this application ONLY GENERATES LINKS depending on your OS.
 
